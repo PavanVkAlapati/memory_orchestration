@@ -1,0 +1,4 @@
+Artificial intelligence (AI) refers to the simulation of human intelligence processes by machines, especially computer systems, enabling them to learn from experience, reason, solve problems, understand natural language, recognize patterns, and make decisions.
+ It encompasses technologies that allow computers and machines to perform tasks typically requiring human intelligence, such as perception, cognition, planning, learning, communication, and physical action.
+ AI systems can analyze vast amounts of data, identify patterns, and adapt over time to improve performance, often using methods like machine learning and deep learning.
+ These systems can be categorized into narrow AI, designed for specific tasks like image recognition or voice assistants, and the more advanced, theoretical general AI, which aims to perform any intellectual task a human can do.
